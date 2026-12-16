@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.row1{
+    height: 40px;
+    width: 300px;
+    padding: 10px;
+}
+input{
+    border: none;
+}
+.row2,.row3,.row4,.row5,.row6{
+    height: 50px;
+    width: 50px;
+    border-radius: 15px;
+    text-align: center;
+    padding: 10px;
+}

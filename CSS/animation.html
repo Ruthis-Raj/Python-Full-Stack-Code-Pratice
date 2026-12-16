@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            height: 50px;
+            width: 50px;
+            transition: all;
+            transition-duration: 2s;
+            transition-timing-function: ease-in-out;
+           /* transition-delay: 2s;*/
+           border-radius: 50%;
+           border: 5px solid grey;
+           border-top: 5px solid blue;
+           animation-name: ruthis;
+           animation-duration: 0.5s;
+           animation-timing-function: ease-in-out;
+           animation-iteration-count: 2;
+
+        }
+        .box:hover{
+            /*height: 150px;
+            width: 150px;
+            border-radius: 50%;*/
+            /*transform: translate(200px,200px);
+            transform: rotate(360deg);
+            transform: skew(360deg,360deg);
+            transform: scale(2.5);*/
+        }
+        @keyframes ruthis{
+            /*from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }*/
+            0%{
+                transform: rotate(0deg);
+                border-top:5px solid blue;
+            }
+            50%{
+                transform: rotate(180deg);
+                border-top: 5px solid yellow;
+            }
+            100%{
+                transform: rotate(360deg);
+                border-top:5px solid red;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: antiquewhite;
+        }
+        nav{
+            background-color: black;
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+        }
+        h1{
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        ul{
+            display: flex;
+        }
+        ul li{
+            list-style-type: none;
+        }
+        li a{
+            text-decoration-line: none;
+            color: white;
+            flex-direction: row;
+            margin-right: 35px;
+            align-items: center;
+            font-size: 16px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        #content1{
+            height: 160px;
+            width: 85%;
+            background-color: white;
+            border-left: 10px solid blue;
+            color: black;
+            position: relative;
+            top: 50px;
+            left: 100px;
+        }
+        #content2{
+            height: 160px;
+            width: 85%;
+            background-color: white;
+            border-left: 10px solid blue;
+            color: black;
+            position: relative;
+            top: 100px;
+            left: 100px;
+        }
+        .heading{
+            color: black;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-left: 20px;
+            padding-top: 30px;
+        }
+        .para{
+            text-align: justify;
+            padding-top: 20px;
+            padding-left: 30px;
+            padding-right: 30px;
+            font-size: 18px;
+            word-spacing: 10px;
+        }
+
+    </style>
+</head>
+<body>
+     <nav>
+        <h1>About us</h1>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+    </nav>
+    <div class="container">
+    <div id="content1">
+        <h1 class="heading">Who We Are</h1>
+        <p class="para">We are a passionate and dedicated team committed to providing quality solutions that meet our customers’ needs.
+        Our goal is to create simple, reliable, and innovative experiences through modern technology.</p>
+    </div>
+    <div id="content2">
+        <h1 class="heading">Why Choose Us</h1>
+        <p class="para">We provide reliable, user-friendly solutions designed to meet your needs and make your experience simple and enjoyable.
+        Our focus is on quality, innovation, and delivering results that you can trust.</p>
+    </div>
+    </div>
+</body>
+</html>
